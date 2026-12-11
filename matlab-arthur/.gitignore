@@ -1,0 +1,14 @@
+# Résultats et figures : ils restent sur nos disques, jamais sur GitHub.
+# Les images .tif sont déjà écartées par le .gitignore du dépôt.
+*.mat
+*.csv
+*.png
+*.jpg
+*.mp4
+*.avi
+*.fig
+Results*/
+Figures/
+
+# Sauvegardes automatiques de MATLAB
+*.asv
