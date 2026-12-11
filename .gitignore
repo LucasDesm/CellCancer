@@ -1,0 +1,29 @@
+# ------------------------------------------------------------------
+# Ce qui reste UNIQUEMENT sur l'ordinateur (jamais envoyé sur GitHub)
+# ------------------------------------------------------------------
+
+# Installation de Fiji (~850 Mo) : à télécharger sur https://fiji.sc
+fiji-latest-win64-jdk/
+
+# Données de l'Institut Curie : images non publiées, et trop lourdes
+# pour GitHub (limite de 100 Mo par fichier)
+curie data/
+*.tif
+*.tiff
+*.zip
+
+# Résultats d'analyse générés par les scripts (dossiers <image>_analyse)
+*_analyse/
+
+# Documents : articles sous droits d'auteur
+*.pdf
+article/
+# ... sauf le cahier des charges du projet, qui est partagé
+!CAHIER DES CHARGES - Institut Curie.pdf
+
+# Fichiers système / éditeur
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
